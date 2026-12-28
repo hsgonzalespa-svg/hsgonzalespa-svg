@@ -25,6 +25,7 @@ Cada proyecto trae su notebook, un reporte en HTML y la documentación del anál
 | [Scorecard de riesgo de crédito](https://github.com/hsgonzalespa-svg/portafolio-machine-learning/tree/main/scorecard-riesgo-credito) | ¿A qué solicitantes aprobar y cómo vigilar el puntaje? | WoE, IV, regresión logística, Gini y KS, puntos de corte, PSI y SQL |
 | [Planificación comercial retail](https://github.com/hsgonzalespa-svg/portafolio-data-science/tree/main/planificacion-comercial-retail) | ¿Cuánto comprar, cargar y reponer en cada tienda de una cuenta? | Sell In, Sell Out, WOS, Fill Rate, Sell Through, Markdown, Excel y Power BI |
 | [Impacto incremental de campañas (uplift)](https://github.com/hsgonzalespa-svg/portafolio-machine-learning/tree/main/uplift-campanas) | ¿A quién le cambia la decisión una campaña? | Experimento con grupo control, modelos de uplift, curvas Qini |
+| [Detección de fraude con tarjeta](https://github.com/hsgonzalespa-svg/portafolio-machine-learning/tree/main/deteccion-fraude) | ¿Qué transacciones revisar para detener más dinero robado? | Clases desbalanceadas, gradient boosting, umbral según costo |
 | [Pipeline de datos con dbt](https://github.com/hsgonzalespa-svg/portafolio-data-science/tree/main/pipeline-datos-dbt) | ¿Cómo llevo archivos crudos a KPIs confiables y actualizados solos? | dbt, DuckDB, SQL en capas, 46 pruebas de calidad, GitHub Actions |
 
 ## Contacto
