@@ -22,6 +22,7 @@ Cada proyecto trae su notebook, un reporte en HTML y la documentación del anál
 | [Análisis de canasta y recomendador](https://github.com/hsgonzalespa-svg/portafolio-data-science/tree/main/canasta-recomendacion) | ¿Qué se compra junto y qué recomendar a cada cliente? | Reglas de asociación con prueba estadística, filtrado colaborativo, evaluación en el tiempo |
 | [Análisis de reseñas con NLP](https://github.com/hsgonzalespa-svg/portafolio-data-science/tree/main/resenas-nlp) | ¿Por qué los clientes no recomiendan un producto? | TF-IDF, regresión logística, modelado de temas, análisis de quejas por categoría |
 | [Modelo de propensión en AWS SageMaker](https://github.com/hsgonzalespa-svg/portafolio-machine-learning/tree/main/propension-sagemaker) | ¿Cómo se entrena, aprueba, usa y vigila un modelo en la nube? | SageMaker Pipelines, Model Registry, Batch Transform, endpoint y Model Monitor |
+| [Scorecard de riesgo de crédito](https://github.com/hsgonzalespa-svg/portafolio-machine-learning/tree/main/scorecard-riesgo-credito) | ¿A qué solicitantes aprobar y cómo vigilar el puntaje? | WoE, IV, regresión logística, Gini y KS, puntos de corte, PSI y SQL |
 
 ## Contacto
 
